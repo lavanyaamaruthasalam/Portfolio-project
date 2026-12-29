@@ -7,27 +7,30 @@ This repository showcases business analytics and business analysis projects focu
 ## Tools & Skills Demonstrated
 
 - Excel (Data Cleaning, Formatting, Pivot Tables)
-- SQL (Joins, Aggregations, CTEs, Window Functions, RFM Segmentation)
+- SQL (Joins, Aggregations, CTEs, Window Functions, RFM Segmentation, Geospatial Distance Analysis)
 - Power BI (Data Modeling, DAX, Interactive Dashboards)
 - Business Analysis
-- Requirements Elicitation & Analysis
-- Stakeholder Analysis
-- AS-IS / TO-BE Process Mapping
-- Business & Functional Requirements
-- BRD / FRD
-- Use Cases
-- User Stories & Acceptance Criteria
-- Business Rules & Scope Definition
-- Process Improvement
+  - Requirements Elicitation & Analysis
+  - Stakeholder Analysis
+  - Root-Cause Analysis (Fishbone Framework)
+  - AS-IS / TO-BE Process Mapping & Gap Analysis
+  - Business & Functional Requirements (BRD / FRD)
+  - Use Cases
+  - User Stories & Acceptance Criteria
+  - Business Rules & Scope Definition
+- Process Improvement & SLA Optimization
 - KPI Development
 - Customer Segmentation
 - Churn Analysis
 - Return Impact & Profitability Analysis
 - Margin Stability Validation
 - Ranking & Contribution Analysis
-- Data storytelling
+- Data Storytelling
 
 ## Projects
+
+### E-Commerce Last-Mile Delivery Optimisation (Data Analysis & Business Analysis)
+Diagnosed end-to-end fulfillment bottlenecks across 96,476+ delivered e-commerce orders using SQL and Power BI, uncovering that last-mile transit accounted for 74.32% (9.33 days) of the 12.56-day total delivery cycle, with a 5.6× disparity between São Paulo (4.74 days) and Roraima (26.38 days) and conservative delivery estimates arriving early 91.9% of the time. Translated empirical distance-band and cross-state routing findings into a 7-branch Fishbone Root-Cause Analysis, AS-IS vs. TO-BE Gap Analysis, Dual-Funnel Order Routing & SLA Optimization Framework (Same-State vs. Cross-State), and Functional Requirements (FR-01 – FR-08).
 
 ### Business Analysis – Digital Recommendation Framework
 
